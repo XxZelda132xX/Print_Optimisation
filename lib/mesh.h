@@ -2,6 +2,8 @@
 #define MESH_H
 
 #include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 
 #pragma pack(push, 1) // stop compiler padding
 typedef struct {
@@ -12,6 +14,7 @@ typedef struct {
     Vector normal;
     Vector p1, p2, p3;
     unsigned short attribute_byte_count;
+    float area;
 } Facet;
 #pragma pack(pop)
 

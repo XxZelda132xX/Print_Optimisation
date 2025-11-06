@@ -4,7 +4,7 @@ CFLAGS := -Wall -Wextra -g -pedantic -Ilib
 VFLAGS := --leak-check=full
 
 TARGET := app
-SRCS := orient.c filIO.c
+SRCS := orient.c lib/analysis.c lib/geometry.c lib/mesh.c lib/utils.c
 OBJS := $(SRCS:.c=.o)
 
 # compile rule

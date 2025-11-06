@@ -1,6 +1,7 @@
 {
     "files.associations": {
         "structs.h": "c",
-        "analysis.h": "c"
+        "analysis.h": "c",
+        "mesh.h": "c"
     }
 }

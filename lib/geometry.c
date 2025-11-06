@@ -122,3 +122,19 @@ void rotate_stl(Stl* stl, Vector rotation) {
         fct-> normal = rotate_vector(fct->normal, rotation.z, 'z');
     }
 }
+
+void initGeomData(GeomData* data, const Stl* stl) {}
+
+void updateGeomData(GeomData* data, const Stl* stl) {
+
+    float xmax = stl->facets[0].p1.x;
+    float xmin = stl->facets[0].p1.x;
+    float ymax = stl->facets[0].p1.y;
+    float ymin = stl->facets[0].p1.y;
+    float zmax = stl->facets[0].p1.z;
+    float zmin = stl->facets[0].p1.z;
+
+    for (int i = 0; i<stl->numTriangles; i++) {
+
+    }
+}

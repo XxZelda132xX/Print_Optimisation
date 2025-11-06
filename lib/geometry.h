@@ -1,11 +1,16 @@
 #ifndef GEOMETRY_H
 #define GEOMETRY_H
 
+#include <stdlib.h>
+#include <math.h>
+
 #include "mesh.h"
 #include "utils.h"
 
 typedef struct {
-    float x_min, x_max, y_min, y_max, z_min, z_max, centroid;
+    float surfaceArea;
+    float centroid;
+    float xmax, xmin, ymax, ymin, zmax, zmin;
 } GeomData;
 
 void offset_vertex(Vector* v, Vector offset);

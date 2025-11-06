@@ -1,7 +1,12 @@
 #ifndef ANALYSIS_H
 #define ANALYSIS_H
 
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+
 #include "mesh.h"
+#include "geometry.h"
 #include "utils.h"
 
 int check_overhang(Facet *fct, float angle_deg);

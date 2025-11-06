@@ -1,7 +1,5 @@
 #include "analysis.h"
 
-
-
 /* Function Checks if a Facet is Past an Overhang Angle*/
 int check_overhang(Facet *fct, float angle_deg) {
     float z_threshold = (float)cos(angle_deg * PI / 180.0);
